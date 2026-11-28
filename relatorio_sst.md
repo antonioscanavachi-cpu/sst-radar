@@ -2,7 +2,7 @@
 
 ## Relatório de monitoramento
 
-**Gerado em:** 27/11/2026 19:44:16
+**Gerado em:** 28/11/2026 18:34:42
 
 **Total de registros:** 15
 
