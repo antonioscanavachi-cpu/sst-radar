@@ -2,9 +2,9 @@
 
 ## Relatório de monitoramento
 
-**Gerado em:** 30/11/2026 23:48:57
+**Gerado em:** 02/12/2026 08:20:38
 
-**Total de registros:** 15
+**Total de registros:** 16
 
 ---
 
@@ -12,7 +12,7 @@
 
 - 🔴 Importantes: 0
 - 🟠 Atenção: 7
-- 🔵 Informativas: 8
+- 🔵 Informativas: 9
 
 ## 🟠 Publicações que merecem atenção
 
@@ -115,6 +115,20 @@
 ---
 
 ## 🔵 Publicações informativas
+
+### Aprendizagem e protagonismo dos trabalhadores são caminhos de transformação da segurança e saúde no trabalho Lançamento de livro na Fundacentro reuniu organizadoras da obra e pesquisadores convidados para debater intervenções formativas, construção coletiva do conhecimento e desafios
+
+**Fonte:** Fundacentro
+
+**Temas:** Segurança do Trabalho
+
+**Importância:** INFORMATIVO
+**Motivo:** Conteúdo relacionado a SST
+
+
+**Link:** https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/aprendizagem-e-protagonismo-dos-trabalhadores-sao-caminhos-de-transformacao-da-seguranca-e-saude-no-trabalho
+
+---
 
 ### Lançamento de livro sobre Ergonomia da Atividade e Laboratório de Mudanças acontece em São Paulo Evento presencial na Fundacentro apresenta intervenções formativas dentro do projeto Itapar e debate como as abordagens participativas podem transformar o trabalho
 
