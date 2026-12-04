@@ -175,6 +175,17 @@
       ],
       "importancia": "INFORMATIVO",
       "data_coleta": "2026-12-02T08:20:35.584706"
+    },
+    {
+      "id": "019416cd3e63b42a09a306d21fb017d21feef1f92a64a5f94b4dd5ae5506a096",
+      "titulo": "Coordenação-Geral de Educação, Saúde e Segurança no Trabalho - CGEST (01.700.3)",
+      "url": "https://www.gov.br/inss/pt-br/composicao/diretoria-de-atendimento/coordenacao-geral-de-educacao-desenvolvimento-e-carreiras",
+      "fonte": "INSS - Notícias",
+      "temas": [
+        "Segurança do Trabalho"
+      ],
+      "importancia": "INFORMATIVO",
+      "data_coleta": "2026-12-04T19:29:58.995181"
     }
   ]
 }
