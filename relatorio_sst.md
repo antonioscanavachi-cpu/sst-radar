@@ -2,9 +2,9 @@
 
 ## Relatório de monitoramento
 
-**Gerado em:** 03/12/2026 12:59:09
+**Gerado em:** 04/12/2026 19:30:08
 
-**Total de registros:** 16
+**Total de registros:** 17
 
 ---
 
@@ -12,7 +12,7 @@
 
 - 🔴 Importantes: 0
 - 🟠 Atenção: 7
-- 🔵 Informativas: 9
+- 🔵 Informativas: 10
 
 ## 🟠 Publicações que merecem atenção
 
@@ -115,6 +115,20 @@
 ---
 
 ## 🔵 Publicações informativas
+
+### Coordenação-Geral de Educação, Saúde e Segurança no Trabalho - CGEST (01.700.3)
+
+**Fonte:** INSS - Notícias
+
+**Temas:** Segurança do Trabalho
+
+**Importância:** INFORMATIVO
+**Motivo:** Conteúdo relacionado a SST
+
+
+**Link:** https://www.gov.br/inss/pt-br/composicao/diretoria-de-atendimento/coordenacao-geral-de-educacao-desenvolvimento-e-carreiras
+
+---
 
 ### Aprendizagem e protagonismo dos trabalhadores são caminhos de transformação da segurança e saúde no trabalho Lançamento de livro na Fundacentro reuniu organizadoras da obra e pesquisadores convidados para debater intervenções formativas, construção coletiva do conhecimento e desafios
 
