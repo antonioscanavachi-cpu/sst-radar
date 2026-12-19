@@ -2,19 +2,33 @@
 
 ## Relatório de monitoramento
 
-**Gerado em:** 18/12/2026 16:32:14
+**Gerado em:** 19/12/2026 15:38:05
 
-**Total de registros:** 17
+**Total de registros:** 18
 
 ---
 
 ## 📊 Resumo
 
 - 🔴 Importantes: 0
-- 🟠 Atenção: 7
+- 🟠 Atenção: 8
 - 🔵 Informativas: 10
 
 ## 🟠 Publicações que merecem atenção
+
+### Saúde Mental e NR-01 são novos temas do aplicativo SST Fácil A partir do ensino dirigido, usuários aprendem por meio de perguntas e respostas
+
+**Fonte:** Fundacentro
+
+**Temas:** NR-01 / GRO / PGR, Riscos psicossociais
+
+**Importância:** ATENÇÃO
+**Motivo:** NR-1 / Gerenciamento de Riscos; Riscos psicossociais / Saúde mental; PGR / GRO; CAT
+
+
+**Link:** https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/saude-mental-e-nr-01-sao-novos-temas-do-aplicativo-sst-facil
+
+---
 
 ### Estudos analisam impactos das condições de trabalho na saúde do docente Publicações científicas abordam saúde mental, organização do trabalho e fatores relacionados ao adoecimento
 
