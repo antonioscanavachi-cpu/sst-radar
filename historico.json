@@ -186,6 +186,18 @@
       ],
       "importancia": "INFORMATIVO",
       "data_coleta": "2026-12-04T19:29:58.995181"
+    },
+    {
+      "id": "35ae3b531dcd6a4d4d74a0a9acfdbcd2afb807b27d01b8ebb299ab03d36e5a40",
+      "titulo": "Saúde Mental e NR-01 são novos temas do aplicativo SST Fácil A partir do ensino dirigido, usuários aprendem por meio de perguntas e respostas",
+      "url": "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/saude-mental-e-nr-01-sao-novos-temas-do-aplicativo-sst-facil",
+      "fonte": "Fundacentro",
+      "temas": [
+        "NR-01 / GRO / PGR",
+        "Riscos psicossociais"
+      ],
+      "importancia": "ATENÇÃO",
+      "data_coleta": "2026-12-19T15:38:02.391182"
     }
   ]
 }
